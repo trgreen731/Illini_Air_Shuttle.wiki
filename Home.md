@@ -13,4 +13,4 @@
 
 **Using this Wiki**
 
-To make contributions to the repository code,
+* To make contributions to the repository code,

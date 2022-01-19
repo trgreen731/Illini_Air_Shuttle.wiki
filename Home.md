@@ -1,9 +1,0 @@
-![](https://github.com/trgreen731/Illini_Air_Shuttle/blob/master/wiki_files/title_image.PNG)
-
-# Welcome to the Illini_Air_Shuttle wiki!
-
-View all the pure code within the repository here.
-
-Take a look at our active projects and the associated action items here.
-
-Browse our club information using the pages shown to the right.

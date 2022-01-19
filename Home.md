@@ -4,6 +4,6 @@
 
 * View all the pure code within the repository here.
 
-* Take a look at our active projects and the associated action items here.
+* Take a look at our active projects and the associated action items [here](https://github.com/trgreen731/Illini_Air_Shuttle/projects).
 
 * Browse our club information using the pages shown to the right.

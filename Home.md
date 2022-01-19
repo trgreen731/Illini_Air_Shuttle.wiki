@@ -11,6 +11,6 @@
 
 ***
 
-** Using this Wiki **
+**Using this Wiki**
 
 To make contributions to the repository code,

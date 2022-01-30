@@ -6,8 +6,4 @@
 
 [**Current Projects**](https://github.com/trgreen731/Illini_Air_Shuttle/projects): open projects being managed through this wiki.
 
-***
-
-**Using this Wiki**
-
-* To make contributions to the repository code,
+**Using this Wiki**: To make contributions to the files, wiki, or projects, email trgreen2@illinois.edu with your github username.

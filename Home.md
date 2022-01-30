@@ -2,10 +2,9 @@
 
 # Welcome to the Illini Air Shuttle Wiki!
 
-* [**Files**](https://github.com/trgreen731/Illini_Air_Shuttle).
+[**Repository Files**](https://github.com/trgreen731/Illini_Air_Shuttle): all the files stored within this wiki/repository.
 
-* [**Current Projects**](https://github.com/trgreen731/Illini_Air_Shuttle/projects).
-
+[**Current Projects**](https://github.com/trgreen731/Illini_Air_Shuttle/projects): open projects being managed through this wiki.
 
 ***
 

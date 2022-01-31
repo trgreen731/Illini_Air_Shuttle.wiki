@@ -1,8 +1,6 @@
 ![](https://github.com/trgreen731/Illini_Air_Shuttle/blob/master/wiki_files/title_image.PNG)
 
-***
-
-## Resources
+# Resources
 
 [**Repository Files**](https://github.com/trgreen731/Illini_Air_Shuttle): all the files stored within this wiki/repository.
 
@@ -10,7 +8,7 @@
 
 **Using this Wiki**: To make contributions to the files, wiki, or projects, email trgreen2@illinois.edu with your github username.
 
-## Publications
+# Publications
 
 [Conceptual Design of an eVTOL Air Shuttle for Rapid Intercity Transport](https://github.com/trgreen731/Illini_Air_Shuttle/blob/master/Conceptual_Design_of_an_eVTOL_Air_Shuttle_for_Rapid_Intercity_Transport.pdf)
 
